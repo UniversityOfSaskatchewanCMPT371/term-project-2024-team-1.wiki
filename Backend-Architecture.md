@@ -16,3 +16,6 @@ The backend architecture we decided to go with is the hexagonal architecture. We
 * Domain Objects
 
 # Database
+
+The database will be MySQL.
+Please reference the diagram for the tables
