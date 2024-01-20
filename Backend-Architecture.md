@@ -23,7 +23,7 @@ Server design
 
 # Database
 
-The database will be MySQL.
+The database will be MySQL.\n
 There will be a total of 5 tables. Arrows from one key to another denotes a foreign key relationship.
 For example, in the User table, there is an arrow from User.clinic_id to VetClinics.id, this denotes the User.clinic_id is a foreign key to VetClinics.id.
 
