@@ -14,3 +14,5 @@ The backend architecture we decided to go with is the hexagonal architecture. We
 ### Domain
 * Repo Interfaces & other Interfaces
 * Domain Objects
+
+# Database
