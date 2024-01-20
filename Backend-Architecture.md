@@ -5,7 +5,7 @@
 
 The backend architecture we decided to go with is the hexagonal architecture. We will have 3 layers:
 ### Adapter
-* Concrete implementations of repo interfaces
+* Concrete implementations of repo interfaces; Can be swapped out via dependency injections
 * Controllers & Handlers
 
 ### Application
