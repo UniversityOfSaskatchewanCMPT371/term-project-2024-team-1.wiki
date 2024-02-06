@@ -7,6 +7,7 @@ The backend architecture we decided to go with is the hexagonal architecture. We
 ### Adapter
 * Concrete implementations of repo interfaces; Can be swapped out via dependency injections
 * Controllers & Handlers
+* Also often called ports. This layer is the entry/exit point of our entire application (not the layer, the actual service).
 
 ### Application
 * Business Logic
