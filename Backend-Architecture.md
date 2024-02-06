@@ -5,19 +5,24 @@
 
 The backend architecture we decided to go with is the hexagonal architecture. We will have 3 layers:
 ### Adapter
-* Concrete implementations of repo interfaces; Can be swapped out via dependency injections
-* Controllers & Handlers
+* Concrete implementations of repo interfaces; Can be swapped out via dependency injections.
+* So implementations of external dependencies/technologies (database, logging, etc.).
+* Controllers & Handlers.
 * Also often called ports. This layer is the entry/exit point of our entire application (not the layer, the actual service).
 
 ### Application
-* Business Logic
-* Facades
+* Core Business Logic.
+* Independent of external technologies used.
+* Facades and services.
 
 ### Domain
 * Repo Interfaces & other Interfaces
-* Domain Objects
+* Domain Objects, Entities, Models, DTOs, DAOs, factories, builders, etc.
+* This layer contains the building blocks of our system
 
-Server design
+Using this architecture, it is imperative that you must make use of dependency injection and be comfortable with it.
+
+# Server design
 ![image](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/assets/78398126/bdf8f537-63e1-4982-9453-a7b7da329c6f)
 
 
