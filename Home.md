@@ -21,6 +21,6 @@ Link for the [ID1 Presentation](https://docs.google.com/presentation/d/1JrtfiwFF
 
 * **Project Requirements (TODO)**
 * [Backend Architecture](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/wiki/Backend-Architecture)
-* **Test Matrix (TODO)**
+* [Backend-related scripts](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/wiki/Backend-Server-Scripts)
 * **Git Conventions (TODO)**
 * **Activity Log**
