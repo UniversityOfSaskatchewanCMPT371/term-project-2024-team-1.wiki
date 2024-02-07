@@ -22,6 +22,6 @@ Link for the [ID1 Presentation](https://docs.google.com/presentation/d/1JrtfiwFF
 * **Project Requirements (TODO)**
 * [Backend Architecture](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/wiki/Backend-Architecture)
 * [Backend-related scripts](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/wiki/Backend-Server-Scripts)
-* [Git Conventions](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/files/14185998/CASI_Github_System.pdf)
+* [Git Conventions](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/wiki/Git-Conventions)
 * **Activity Log**
 * [Hour Tracker](https://docs.google.com/spreadsheets/d/13nlsZ5hCVMX8MgzA5QqiwSVEb9M3FKF2-p809cO_ekE/edit#gid=0)
