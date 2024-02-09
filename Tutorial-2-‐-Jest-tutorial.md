@@ -1,5 +1,7 @@
 Speaker: Thai
+
 Attendees: Kurt, Narek, Devam, Leo, Aaryan Patel, Evander, Princess
+
 # Structure
 
 ```typescript
