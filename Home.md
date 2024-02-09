@@ -19,7 +19,7 @@ Link for the [ID1 Presentation](https://docs.google.com/presentation/d/1JrtfiwFF
 
 # Useful Wiki Links
 
-* **Project Requirements (TODO)**
+* Requirements Doc(https://docs.google.com/document/d/1FqnODqyfyzzrNMGWEZaX_FZC4fRRli3EbFW4bkSgFk4/edit?usp=sharing)
 * [Backend Architecture](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/wiki/Backend-Architecture)
 * [Backend-related scripts](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/wiki/Backend-Server-Scripts)
 * [Test plans](https://drive.google.com/drive/folders/16webZLtBMzSXsNtrB427g_1xnNBlzFp5?usp=drive_link)
