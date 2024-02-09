@@ -1,4 +1,4 @@
-Speaker: Thai
+Speaker/Host: Thai
 
 Attendees: Kurt, Narek, Devam, Leo, Aaryan Patel, Evander, Princess
 
