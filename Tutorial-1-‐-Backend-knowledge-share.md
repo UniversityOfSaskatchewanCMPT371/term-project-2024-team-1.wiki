@@ -1,3 +1,5 @@
+Attendees: everyone except Devam.
+
 # How to access remote server & useful commands
 
 ### How to get into the remote server
