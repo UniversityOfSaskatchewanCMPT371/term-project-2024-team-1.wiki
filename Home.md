@@ -5,11 +5,13 @@ Our project will be the CASI Project.
 [Deliverable folder (Google Drive)](https://drive.google.com/drive/folders/1T5Q-595SY87BBfRUvDz_K2KbBwt3j2mh?usp=drive_link)
 
 # ID1
-Link to google drive containing [documents for ID1](https://drive.google.com/drive/folders/13sDbXCYxcrFkGfwBk3Bi-UW69x1_eojC)
+Link to Google Drive folder containing [documents for ID1](https://drive.google.com/drive/folders/13sDbXCYxcrFkGfwBk3Bi-UW69x1_eojC)
 
 Link for the [ID1 Presentation](https://docs.google.com/presentation/d/1JrtfiwFFhltsoonlIl6CHNMaLfW4IRxlszeZSeNZyw8/edit#slide=id.g2b1a93a11b6_0_40)
 
 # ID2
+Link to Google Drive folder containing [documents for ID2](https://drive.google.com/drive/folders/1SuFGxPec9s2Ut7OaEgwS-oQWrOTm9Sy_?usp=drive_link)
+Link to the [tag for ID2](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/releases/tag/ID2)
 
 # ID3
 
