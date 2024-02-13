@@ -1,4 +1,4 @@
-Speak/Host: Thai
+Speaker/Host: Thai
 
 Attendees: everyone except Devam.
 
