@@ -40,7 +40,8 @@
 
 	|```git commit -m "chore: Update dependencies"```|
 
-- **breaking change:** The new version of the software isn't fully compatible with the previous one. It might need changes to existing code or configurations to work correctly. Prefixed with "!"
+- **breaking change:** The new version of the software isn't fully compatible with the previous one. It might need changes to existing code or configurations to work correctly (Prefixed with "!").
+
         |```git commit -m "chore: Update dependencies"```|
 
 #### Git Workflow
