@@ -26,19 +26,22 @@
 #### Commit Messages in Git:
 - **feat:** Use this prefix for commits related to new features.
 
-	 |``` git commit -m "feat!: Add new feature XYZ" ```|
+	 |``` git commit -m "feat: Add new feature XYZ" ```|
 
 - **fix:** Use this prefix for commits that address bug fixes.
 
-	| ```git commit -m "fix!: Resolve issue ABC"``` |
+	| ```git commit -m "fix: Resolve issue ABC"``` |
 
 - **refactor:** Apply this prefix for commits related to code refactoring.
 
-	| ```git commit -m "refactor!: Improve function XYZ"``` |
+	| ```git commit -m "refactor: Improve function XYZ"``` |
 
 - **chore:** Use this prefix for general tasks, maintenance, or non-functional changes.
 
-	|```git commit -m "chore!: Update dependencies"```|
+	|```git commit -m "chore: Update dependencies"```|
+
+- **breaking change:** The new version of the software isn't fully compatible with the previous one. It might need changes to existing code or configurations to work correctly. Prefixed with "!"
+        |```git commit -m "chore: Update dependencies"```|
 
 #### Git Workflow
 
