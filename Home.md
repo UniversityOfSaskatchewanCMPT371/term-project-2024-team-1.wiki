@@ -29,4 +29,4 @@ Link to the [tag for ID2](https://github.com/UniversityOfSaskatchewanCMPT371/ter
 * [Git Conventions](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/wiki/Git-Conventions)
 * **Activity Log**
 * [Hour Tracker](https://docs.google.com/spreadsheets/d/13nlsZ5hCVMX8MgzA5QqiwSVEb9M3FKF2-p809cO_ekE/edit#gid=0)
-*[Figma] (https://www.figma.com/file/JKxRRE9YYOCVaJPBPR3T3E/Casi-mockup?type=design&node-id=145%3A1101&mode=design&t=j5Dh7ov5dk0EVN5f-1)
+* [Figma](https://www.figma.com/file/JKxRRE9YYOCVaJPBPR3T3E/Casi-mockup?type=design&node-id=145%3A1101&mode=design&t=j5Dh7ov5dk0EVN5f-1)
