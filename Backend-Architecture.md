@@ -36,4 +36,4 @@ There will be a total of 5 tables. Arrows from one key to another denotes a fore
 For example, in the User table, there is an arrow from User.clinic_id to VetClinics.id, this denotes the User.clinic_id is a foreign key to VetClinics.id.
 
 Database schema design
-![image](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/assets/78398126/381917fd-b92a-4e3f-bfaf-d46c86d410e3)
+![](https://cdn.discordapp.com/attachments/1206732037705306142/1213285748132814848/DB_schema_v3.jpg?ex=65f4eb68&is=65e27668&hm=31f957a6fe09f3ad510a97205d09b6421292d859f606bad1f7fa864cbb8077cc&)
