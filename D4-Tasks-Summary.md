@@ -14,7 +14,7 @@
 - [ ] Admin Features
     - [ ] Create Survey Feature:
         - [ ] Front End UI: Narek in charge and to be completed by Mar 14; reach out to Evander for UI flow questions and refer to sample pdf survey Dr. Epp provided.
-            - Derived Requirements:
+            - [ ] Derived Requirements:
                 - [ ] Single Level Questions
                 - [ ] Drop Down Type Question
                 - [ ] Rows and Columns Drop Down Type Question
