@@ -20,6 +20,9 @@ Link to Google Drive folder containing [documents for ID3](https://drive.google.
 Link to the [tag for ID3](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/releases/tag/ID3)
 
 # ID4
+Link to Google Drive folder containing [documents for ID4](https://drive.google.com/drive/folders/1lg2tpO6QbB7TKggyRo513eburvHZiWOn?usp=drive_link)
+
+Link to the [tag for ID4](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/releases/tag/ID4)
 
 # ID5
 
