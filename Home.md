@@ -25,6 +25,9 @@ Link to Google Drive folder containing [documents for ID4](https://drive.google.
 Link to the [tag for ID4](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/releases/tag/ID4)
 
 # ID5
+Link to Google Drive folder containing [documents for ID5](https://drive.google.com/drive/folders/1uTmxJw6tllgO26iPEJlR-1adDJcKeEoR?usp=drive_link)
+
+Link to the [tag for ID5](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-1/releases/tag/ID5)
 
 # Useful Wiki Links
 
